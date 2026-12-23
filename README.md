@@ -21,7 +21,7 @@ A live reading shelf where a Claude agent picks my next books. **[See it running
 
 ### Language and LLMs
 
-- **[Market summary agent](https://github.com/cerenkasap/market-summary-agent):** a LangGraph workflow that turns price data and headlines into a short daily summary for a stock ticker. It's a demo that runs on sample data.
+- **[Market summary agent](https://github.com/cerenkasap/market-summary-agent):** a LangGraph agent that explains a stock's latest price move using real prices and headlines. The model chooses what to research, Python calculates every number, and code checks each draft for unsupported numbers and uncited reasons.
 - **[Financial sentiment analysis](https://github.com/cerenkasap/financial_sentiment_analysis):** classifies financial news and stock tweets as negative, neutral or positive, with 80% accuracy on held-out sentences (always guessing the largest class gets 49%). The rebuild fixed a data leak and contradictory labels in my 2022 version.
 - **[Restaurant review analysis](https://github.com/cerenkasap/restaurant_review_analysis):** classifies restaurant reviews as positive or negative. I found that my 2022 text cleaning deleted the word "not", then rebuilt the model with sentence embeddings and raised cross-validated accuracy from 78% to 90%.
 
