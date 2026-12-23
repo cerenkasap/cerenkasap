@@ -13,11 +13,17 @@ A live reading shelf where a Claude agent picks my next books. **[See it running
 
 ## More projects
 
-| Project | What it covers |
-|---|---|
-| [Employee promotion prediction](https://github.com/cerenkasap/prediction_of_employee_promotion) | Tested ML pipeline with MLflow, a fairness audit and an API. Fixed a data leak in my 2022 version, then raised PR-AUC from 0.31 to 0.57 |
-| [Sleep and health analysis](https://github.com/cerenkasap/sleep-ab-test) | Observational analysis of sleep duration, stress and heart rate on a synthetic dataset |
-| [Financial sentiment analysis](https://github.com/cerenkasap/financial_sentiment_analysis) | Text classification with TF-IDF |
+### Machine learning and data science
+
+- **[Employee promotion prediction](https://github.com/cerenkasap/prediction_of_employee_promotion):** ranks employees for promotion review from HR records. It has a tested pipeline, MLflow tracking, a fairness audit and an API. I found a data leak in my 2022 version, fixed it, and then raised PR-AUC from 0.31 to 0.57.
+- **[Sleep and health analysis](https://github.com/cerenkasap/sleep-ab-test):** looks at how stress and heart rate vary with sleep duration in a synthetic dataset, adjusting for age, gender and occupation.
+- **[Book ratings](https://github.com/cerenkasap/book_ratings):** predicts a book's average Goodreads rating from details such as author, language and page count, and serves predictions through a small Flask API.
+
+### Language and LLMs
+
+- **[Market summary agent](https://github.com/cerenkasap/market-summary-agent):** a LangGraph workflow that turns price data and headlines into a short daily summary for a stock ticker. It's a demo that runs on sample data.
+- **[Financial sentiment analysis](https://github.com/cerenkasap/financial_sentiment_analysis):** classifies financial sentences as positive, negative or neutral.
+- **[Restaurant review analysis](https://github.com/cerenkasap/restaurant_review_analysis):** classifies 1,000 restaurant reviews as positive or negative, comparing several models and ways of turning text into features.
 
 ## Tools I use
 
