@@ -15,7 +15,7 @@ A live reading shelf where a Claude agent picks my next books. **[See it running
 
 ### Machine learning and data science
 
-- **[Employee promotion prediction](https://github.com/cerenkasap/prediction_of_employee_promotion):** ranks employees for promotion review from HR records. It has a tested pipeline, MLflow tracking, a fairness audit and an API. I found a data leak in my 2022 version, fixed it, and then raised PR-AUC from 0.31 to 0.57.
+- **[Employee promotion prediction](https://github.com/cerenkasap/prediction_of_employee_promotion):** ranks employees for promotion review from HR records. **[Try the live API](https://promotion.cerenkasap.ca).** I found a data leak in my 2022 version, fixed it, and then raised PR-AUC from 0.31 to 0.57. It also has a fairness audit, automated retraining, and quality checks that stop a worse model from being released.
 - **[Sleep and health analysis](https://github.com/cerenkasap/sleep-ab-test):** looks at how stress and heart rate vary with sleep duration in a synthetic dataset, adjusting for age, gender and occupation.
 - **[Book ratings](https://github.com/cerenkasap/book_ratings):** predicts a book's average Goodreads rating from details such as author, publisher and length. On held-out books its error is 21% lower than always guessing the median, mostly for authors it already knows. Includes a tested Flask API.
 
