@@ -15,7 +15,7 @@ A live reading shelf where a Claude agent picks my next books. **[See it running
 
 | Project | What it covers |
 |---|---|
-| [Employee promotion prediction](https://github.com/cerenkasap/prediction_of_employee_promotion) | Classification on imbalanced HR data |
+| [Employee promotion prediction](https://github.com/cerenkasap/prediction_of_employee_promotion) | Tested ML pipeline with MLflow, a fairness audit and an API. Fixed a data leak in my 2022 version, then raised PR-AUC from 0.31 to 0.57 |
 | [Sleep and health analysis](https://github.com/cerenkasap/sleep-ab-test) | Observational analysis of sleep duration, stress and heart rate on a synthetic dataset |
 | [Financial sentiment analysis](https://github.com/cerenkasap/financial_sentiment_analysis) | Text classification with TF-IDF |
 
