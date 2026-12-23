@@ -23,7 +23,7 @@ A live reading shelf where a Claude agent picks my next books. **[See it running
 
 - **[Market summary agent](https://github.com/cerenkasap/market-summary-agent):** a LangGraph workflow that turns price data and headlines into a short daily summary for a stock ticker. It's a demo that runs on sample data.
 - **[Financial sentiment analysis](https://github.com/cerenkasap/financial_sentiment_analysis):** classifies financial sentences as positive, negative or neutral.
-- **[Restaurant review analysis](https://github.com/cerenkasap/restaurant_review_analysis):** classifies 1,000 restaurant reviews as positive or negative, comparing several models and ways of turning text into features.
+- **[Restaurant review analysis](https://github.com/cerenkasap/restaurant_review_analysis):** classifies restaurant reviews as positive or negative. I found that my 2022 text cleaning deleted the word "not", then rebuilt the model with sentence embeddings and raised cross-validated accuracy from 78% to 90%.
 
 ## Tools I use
 
