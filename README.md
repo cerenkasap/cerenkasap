@@ -15,15 +15,15 @@ A live reading shelf where a Claude agent picks my next books. **[See it running
 
 ### Machine learning and data science
 
-- **[Employee promotion prediction](https://github.com/cerenkasap/prediction_of_employee_promotion):** ranks employees for promotion review from HR records. **[Try the live API](https://promotion.cerenkasap.ca).** I found a data leak in my 2022 version, fixed it, and then raised PR-AUC from 0.31 to 0.57. It also has a fairness audit, automated retraining, and quality checks that stop a worse model from being released.
+- **[Employee promotion prediction](https://github.com/cerenkasap/prediction_of_employee_promotion):** ranks employees for promotion review from HR records. **[Try the live API](https://promotion.cerenkasap.ca).** On held-out employees, 83% of the people it flags were promoted, against 8.5% of employees overall, and it finds about 4 in 10 promotions. It has a fairness audit, automated retraining, and quality checks that stop a worse model from being released.
 - **[Sleep and health analysis](https://github.com/cerenkasap/sleep-ab-test):** looks at how stress and heart rate vary with sleep duration in a synthetic dataset, adjusting for age, gender and occupation.
 - **[Book ratings](https://github.com/cerenkasap/book_ratings):** predicts a book's average Goodreads rating from details such as author, publisher and length. On held-out books its error is 21% lower than always guessing the median, mostly for authors it already knows. Includes a tested Flask API.
 
 ### Language and LLMs
 
 - **[Market summary agent](https://github.com/cerenkasap/market-summary-agent):** a LangGraph agent that explains a stock's latest price move using real prices and headlines. The model chooses what to research, Python calculates every number, and code checks each draft for unsupported numbers and uncited reasons.
-- **[Financial sentiment analysis](https://github.com/cerenkasap/financial_sentiment_analysis):** classifies financial news and stock tweets as negative, neutral or positive, with 80% accuracy on held-out sentences (always guessing the largest class gets 49%). The rebuild fixed a data leak and contradictory labels in my 2022 version.
-- **[Restaurant review analysis](https://github.com/cerenkasap/restaurant_review_analysis):** classifies restaurant reviews as positive or negative. I found that my 2022 text cleaning deleted the word "not", then rebuilt the model with sentence embeddings and raised cross-validated accuracy from 78% to 90%.
+- **[Financial sentiment analysis](https://github.com/cerenkasap/financial_sentiment_analysis):** classifies financial news and stock tweets as negative, neutral or positive. It reaches 80% accuracy on held-out sentences, where always guessing the largest class gets 49%. I chose a small model that trains in seconds on a CPU over a slightly more accurate one that needs a large download.
+- **[Restaurant review analysis](https://github.com/cerenkasap/restaurant_review_analysis):** classifies one-sentence restaurant reviews as positive or negative. **[Try the live demo](https://reviews.cerenkasap.ca).** It uses sentence embeddings with logistic regression, runs on a CPU with no API key, and reaches 90% cross-validated accuracy, where always guessing one class gets 50%.
 
 ## Tools I use
 
